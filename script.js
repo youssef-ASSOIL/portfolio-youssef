@@ -45,6 +45,10 @@ const I18N = {
         proj_bio_desc: 'Plateforme web moderne et vitrine commerciale pour une entreprise de bio-nettoyage dans le Gard (30). Architecture réactive en Angular 20 et parcours client fluide.',
         proj_bio_role: 'Conception UI/UX, Dev Front-End Angular & SEO Local',
         proj_bio_res: 'Architecture responsive, devis interactif & performance 95+',
+        proj_gaz_title: 'GazToday — ERP de distribution de gaz',
+        proj_gaz_desc: 'Application web & mobile de gestion pour un distributeur de bouteilles de gaz à Sefrou (Maroc) : tournées des livreurs, stock (pleines, vides, étrangères), crédits clients, caisse, paie et factures, avec lecture automatique des bons de livraison.',
+        proj_gaz_role: 'Conception, développement Full-Stack (React / Node.js) & déploiement VPS en HTTPS',
+        proj_gaz_res: 'En production : app mobile pour 6 livreurs, stock et bénéfices calculés automatiquement',
         proj_live_cta: 'Visiter le site web en direct ↗',
 
         term_cmds_label: 'Commandes :',
@@ -208,6 +212,10 @@ const I18N = {
         proj_bio_desc: 'Modern web platform and commercial showcase for an eco-cleaning business in Gard (30). Reactive Angular 20 architecture and smooth client booking flow.',
         proj_bio_role: 'UI/UX Design, Angular Front-End Dev & Local SEO',
         proj_bio_res: 'Responsive architecture, live estimator & 95+ performance',
+        proj_gaz_title: 'GazToday — Gas Distribution ERP',
+        proj_gaz_desc: 'Web & mobile management app for a gas cylinder distributor in Sefrou (Morocco): driver rounds, stock (full, empty, third-party cylinders), customer credit, cash, payroll and invoices, with automatic reading of delivery notes.',
+        proj_gaz_role: 'Design, Full-Stack development (React / Node.js) & VPS deployment over HTTPS',
+        proj_gaz_res: 'In production: mobile app for 6 drivers, stock and profit computed automatically',
         proj_live_cta: 'Visit Live Website ↗',
 
         term_cmds_label: 'Commands:',
@@ -371,6 +379,10 @@ const I18N = {
         proj_bio_desc: 'Moderne Webplattform für ein Reinigungsunternehmen in Gard (30). Reaktive Angular 20-Architektur und reibungslose Buchung.',
         proj_bio_role: 'UI/UX-Design, Angular-Frontend-Entwicklung & lokales SEO',
         proj_bio_res: 'Responsive Architektur, Live-Kalkulator & 95+ Performance',
+        proj_gaz_title: 'GazToday — ERP für Gasvertrieb',
+        proj_gaz_desc: 'Web- & Mobile-Verwaltungsanwendung für einen Gasflaschenhändler in Sefrou (Marokko): Fahrertouren, Bestand (voll, leer, Fremdflaschen), Kundenkredite, Kasse, Lohn und Rechnungen, mit automatischem Auslesen der Lieferscheine.',
+        proj_gaz_role: 'Konzeption, Full-Stack-Entwicklung (React / Node.js) & VPS-Deployment mit HTTPS',
+        proj_gaz_res: 'Im Produktivbetrieb: Mobile-App für 6 Fahrer, Bestand und Gewinn automatisch berechnet',
         proj_live_cta: 'Live-Website besuchen ↗',
 
         term_cmds_label: 'Befehle:',
@@ -534,6 +546,10 @@ const I18N = {
         proj_bio_desc: 'منصة ويب عصرية وواجهة تجارية لخدمات التنظيف في Gard (30). معمارية تفاعلية بـ Angular 20 وتجربة حجز سلسة.',
         proj_bio_role: 'تصميم الواجهات، تطوير Angular وتهيئة محركات البحث المحلية',
         proj_bio_res: 'تصميم متجاوب، حاسبة أسعار تفاعلية وأداء فائق 95+',
+        proj_gaz_title: 'GazToday — نظام تسيير توزيع الغاز',
+        proj_gaz_desc: 'تطبيق ويب وموبايل لتسيير شركة توزيع قنينات الغاز بصفرو (المغرب): جولات الموزعين، المخزون (المملوءة، الفارغة، الأجنبية)، كريدي الزبناء، الصندوق، الأجور والفواتير، مع قراءة تلقائية لوصولات التسليم.',
+        proj_gaz_role: 'التصميم والتطوير الشامل (React / Node.js) والنشر على خادم VPS بـ HTTPS',
+        proj_gaz_res: 'في الاستغلال الفعلي: تطبيق موبايل لـ 6 موزعين، وحساب تلقائي للمخزون والأرباح',
         proj_live_cta: 'زيارة الموقع مباشرة ↗',
 
         term_cmds_label: 'الأوامر:',
@@ -2229,25 +2245,33 @@ if (terminalOutput) {
                     '  1. SEPA Pro          — C# / .NET 9, Blazor, EF Core, SQL Server, XML ISO 20022\n' +
                     '  2. Astreinte Web V2  — CodeIgniter 4, REST API / JWT, Back-Office\n' +
                     '  3. Astreinte Mobile  — .NET MAUI, C#, SQLite (Offline-First)\n' +
-                    '  4. Assala Iskane ERP — Spring Boot 3 (Java 17), React 18, MySQL, Docker';
+                    '  4. Assala Iskane ERP — Spring Boot 3 (Java 17), React 18, MySQL, Docker\n' +
+                    '  5. H&C Cleaning      — Angular 20, TypeScript, Tailwind CSS\n' +
+                    '  6. GazToday          — React 18, Node.js / Express, Vite, VPS Linux';
             } else if (currentLang === 'de') {
                 out.innerHTML = '<span class="ok">Realisierte Projekte:</span>\n' +
                     '  1. SEPA Pro          — C# / .NET 9, Blazor, EF Core, SQL Server, XML ISO 20022\n' +
                     '  2. Astreinte Web V2  — CodeIgniter 4, REST-API / JWT, Back-Office\n' +
                     '  3. Astreinte Mobile  — .NET MAUI, C#, SQLite (Offline-Betrieb)\n' +
-                    '  4. Assala Iskane ERP — Spring Boot 3 (Java 17), React 18, MySQL, Docker';
+                    '  4. Assala Iskane ERP — Spring Boot 3 (Java 17), React 18, MySQL, Docker\n' +
+                    '  5. H&C Cleaning      — Angular 20, TypeScript, Tailwind CSS\n' +
+                    '  6. GazToday          — React 18, Node.js / Express, Vite, VPS Linux';
             } else if (currentLang === 'ar') {
                 out.innerHTML = '<span class="ok">المشاريع المنجزة:</span>\n' +
                     '  1. SEPA Pro          — C# / .NET 9, Blazor, EF Core, SQL Server, XML ISO 20022\n' +
                     '  2. Astreinte Web V2  — CodeIgniter 4, REST API / JWT, Back-Office\n' +
                     '  3. Astreinte Mobile  — .NET MAUI, C#, SQLite (Offline-First)\n' +
-                    '  4. Assala Iskane ERP — Spring Boot 3 (Java 17), React 18, MySQL, Docker';
+                    '  4. Assala Iskane ERP — Spring Boot 3 (Java 17), React 18, MySQL, Docker\n' +
+                    '  5. H&C Cleaning      — Angular 20, TypeScript, Tailwind CSS\n' +
+                    '  6. GazToday          — React 18, Node.js / Express, Vite, VPS Linux';
             } else {
                 out.innerHTML = '<span class="ok">Projets réalisés :</span>\n' +
                     '  1. SEPA Pro          — C# / .NET 9, Blazor, EF Core, SQL Server, XML ISO 20022\n' +
                     '  2. Astreinte Web V2  — CodeIgniter 4, API REST / JWT, Back-Office\n' +
                     '  3. Astreinte Mobile  — .NET MAUI, C#, SQLite (Mode Hors-Ligne)\n' +
-                    '  4. Assala Iskane ERP — Spring Boot 3 (Java 17), React 18, MySQL, Docker';
+                    '  4. Assala Iskane ERP — Spring Boot 3 (Java 17), React 18, MySQL, Docker\n' +
+                    '  5. H&C Cleaning      — Angular 20, TypeScript, Tailwind CSS\n' +
+                    '  6. GazToday          — React 18, Node.js / Express, Vite, VPS Linux';
             }
         } else if (cmd === 'skills') {
             out.textContent = 'C#/.NET      : .NET 9, Blazor, .NET MAUI, Entity Framework Core\nBackend      : Java 17, Spring Boot 3, PHP (Symfony, CodeIgniter 4)\nFrontend     : React 18, TypeScript, Angular\nData & DevOps: SQL Server, MySQL, SQLite, Docker, GitHub Actions, Linux';
