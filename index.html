@@ -25,8 +25,9 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="apple-touch-icon" href="favicon.svg">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="design-v2.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <script>
         (function () {
             try {
@@ -115,6 +116,10 @@
                 <p class="hero-bio-secondary" data-i18n="hero_bio_2">Passionné par l'architecture logicielle, la qualité du code et l'automatisation des processus, je conçois des solutions fiables, maintenables et adaptées aux besoins métier.</p>
 
                 <div class="hero-stats">
+                    <a class="stat" href="#gaztoday" style="text-decoration:none">
+                        <h4>1</h4>
+                        <span data-i18n="stat_prod">App en production</span>
+                    </a>
                     <div class="stat">
                         <h4>3</h4>
                         <span data-i18n="stat_internships">Stages en entreprise</span>
@@ -146,6 +151,78 @@
             <a href="https://github.com/youssef-ASSOIL" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
             <a href="mailto:assoilyoussef02@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
             <button type="button" class="social-copy-btn" data-copy-email="assoilyoussef02@gmail.com" aria-label="Copier l'email" title="Copier l'email"><i class="fa-regular fa-copy"></i></button>
+        </div>
+    </section>
+
+    <!-- Projet phare : GazToday -> GazTech Pro -->
+    <section id="gaztoday" class="section gz-section">
+        <div class="container">
+            <span class="eyebrow gz-eyebrow"><span class="gz-live-dot"></span> <span data-i18n="gz_eyebrow">Projet phare · en production</span></span>
+            <h2 class="section-title gz-title" data-i18n="gz_title">GazToday, puis GazTech Pro</h2>
+
+            <div class="gz-case reveal">
+                <div class="gz-intro">
+                    <p class="gz-lead" data-i18n="gz_lead">Un distributeur de bouteilles de gaz au Maroc gérait ses tournées, ses crédits et son stock sur papier et dans des fichiers Excel. J'ai analysé le métier, puis conçu et développé seul une application web et mobile qui calcule juste à la saisie et ne perd jamais une donnée.</p>
+                    <dl class="gz-facts">
+                        <div><dt data-i18n="gz_role_l">Rôle</dt><dd data-i18n="gz_role">Analyse, conception, développement, DevOps</dd></div>
+                        <div><dt data-i18n="gz_team_l">Équipe</dt><dd data-i18n="gz_team">Seul, responsable de toute l'informatique</dd></div>
+                        <div><dt>Stack</dt><dd>React 18, Vite, Node.js, Express, PostgreSQL</dd></div>
+                        <div><dt data-i18n="gz_deploy_l">Mise en ligne</dt><dd data-i18n="gz_deploy">VPS Linux, déploiement automatique à chaque push</dd></div>
+                    </dl>
+                    <div class="gz-numbers">
+                        <div><strong>55</strong><span data-i18n="gz_n_tests">tests à chaque push</span></div>
+                        <div><strong>5</strong><span data-i18n="gz_n_roles">rôles utilisateurs</span></div>
+                        <div><strong>FR · AR</strong><span data-i18n="gz_n_lang">interface bilingue</span></div>
+                    </div>
+                    <a class="gz-btn" href="https://gaztoday.com" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> <span data-i18n="gz_cta">Voir gaztoday.com</span></a>
+                </div>
+
+                <div class="gz-mock" role="img" aria-label="Illustration de l'écran de clôture, avec des données inventées">
+                    <div class="gz-mock-bar"><span></span><span></span><span></span><p data-i18n="gz_mock_title">Clôture du jour · données de démonstration</p></div>
+                    <div class="gz-mock-body">
+                        <div class="gz-kpis">
+                            <div><p data-i18n="gz_mock_paid">Encaissé</p><strong>46 070 DH</strong></div>
+                            <div><p data-i18n="gz_mock_bottles">Bouteilles</p><strong>356</strong></div>
+                            <div><p data-i18n="gz_mock_gap">Écart</p><strong class="gz-warn">−40 DH</strong></div>
+                        </div>
+                        <table>
+                            <thead><tr><th data-i18n="gz_th_tour">Tournée</th><th data-i18n="gz_th_sold">Vendues</th><th data-i18n="gz_th_paid">Versé</th><th data-i18n="gz_mock_gap">Écart</th></tr></thead>
+                            <tbody>
+                                <tr><td>A</td><td>142</td><td>18 460</td><td><span class="gz-pill ok">0</span></td></tr>
+                                <tr><td>B</td><td>118</td><td>15 230</td><td><span class="gz-pill ok">0</span></td></tr>
+                                <tr><td>C</td><td>96</td><td>12 380</td><td><span class="gz-pill warn">−40</span></td></tr>
+                            </tbody>
+                        </table>
+                        <div class="gz-stock">
+                            <div><span>12 kg</span><i><b style="width:78%"></b></i></div>
+                            <div><span>6 kg</span><i><b style="width:54%"></b></i></div>
+                            <div><span>3 kg</span><i><b style="width:66%"></b></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gz-features">
+                <article class="gz-feature reveal"><span>01</span><h3 data-i18n="gz_f1_t">Clôture de tournée en direct</h3><p data-i18n="gz_f1_d">Sorties, retours, crédits et dépenses : le net à verser et l'écart de caisse se calculent pendant la saisie.</p></article>
+                <article class="gz-feature reveal"><span>02</span><h3 data-i18n="gz_f2_t">Hors ligne pour les livreurs</h3><p data-i18n="gz_f2_d">PWA avec service worker et file d'envoi idempotente : une feuille envoyée deux fois n'est enregistrée qu'une fois.</p></article>
+                <article class="gz-feature reveal"><span>03</span><h3 data-i18n="gz_f3_t">Aucune donnée écrasée</h3><p data-i18n="gz_f3_d">Contrôle de version optimiste : si un autre appareil a écrit entre-temps, le serveur répond 409 et rien n'est perdu.</p></article>
+                <article class="gz-feature reveal"><span>04</span><h3 data-i18n="gz_f4_t">Bons de livraison lus en photo</h3><p data-i18n="gz_f4_d">OCR lancé trois fois, valeurs votées puis vérifiées par les totaux du bon. En cas de doute, le gérant valide.</p></article>
+                <article class="gz-feature reveal"><span>05</span><h3 data-i18n="gz_f5_t">Crédits clients tracés</h3><p data-i18n="gz_f5_d">Chaque mouvement garde client, livreur, camion et date, avec journal d'audit et restauration en un clic.</p></article>
+                <article class="gz-feature reveal"><span>06</span><h3 data-i18n="gz_f6_t">CI/CD et exploitation</h3><p data-i18n="gz_f6_d">GitHub Actions teste puis déploie sur un VPS Linux (Caddy, HTTPS). Supervision, alertes et sauvegardes quotidiennes.</p></article>
+            </div>
+
+            <div class="gz-saas reveal">
+                <div class="gz-saas-logo">
+                    <img class="gz-logo-dark" src="gaztech-pro-sombre.webp" alt="Logo GazTech Pro" width="640" height="219">
+                    <img class="gz-logo-light" src="gaztech-pro-clair.webp" alt="Logo GazTech Pro" width="640" height="219">
+                </div>
+                <div>
+                    <span class="gz-saas-kicker" data-i18n="gz_saas_kicker">De l'outil interne au produit</span>
+                    <h3 data-i18n="gz_saas_title">GazTech Pro : la même application pour d'autres distributeurs</h3>
+                    <p data-i18n="gz_saas_desc">Un seul code, une marque par société (logo, villes, camions, factures) et une installation séparée pour chaque client : ses données restent chez lui. La démonstration tourne avec des données inventées, et les tests passent sur chaque marque.</p>
+                    <p class="gz-slogan">« Gérez mieux, livrez plus »</p>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -278,6 +355,23 @@
             <span class="eyebrow" data-i18n="exp_eyebrow">02 — Mon parcours en entreprise</span>
             <h2 class="section-title" data-i18n="exp_title">Expérience Professionnelle</h2>
             <div class="timeline">
+                <!-- GAZ TODAY -->
+                <div class="timeline-item timeline-current">
+                    <div class="timeline-dot"></div>
+                    <span class="timeline-date" data-i18n="exp_gaz_date">Décembre 2026 – aujourd'hui | Sefrou, Maroc (à distance)</span>
+                    <div class="timeline-content">
+                        <h3 data-i18n="exp_gaz_role">GAZ TODAY SARL — Ingénieur Full-Stack &amp; DevOps (Freelance)</h3>
+                        <h4 data-i18n="exp_gaz_sub">Seul responsable de l'informatique — application de gestion en production, utilisée chaque jour</h4>
+                        <ul class="exp-list">
+                            <li data-i18n="exp_gaz_b1"><strong>Analyse métier :</strong> tournées des livreurs, clôture de caisse, crédits clients, stock et achats fournisseur, définis avec le gérant.</li>
+                            <li data-i18n="exp_gaz_b2"><strong>Stack :</strong> <strong>React 18</strong> + Vite (PWA hors ligne), <strong>Node.js / Express</strong>, <strong>PostgreSQL</strong>, architecture n-tiers avec injection de dépendances.</li>
+                            <li data-i18n="exp_gaz_b3"><strong>Fiabilité :</strong> file d'envoi idempotente, contrôle de version optimiste (409), journal d'audit avec restauration, OCR des bons de livraison.</li>
+                            <li data-i18n="exp_gaz_b4"><strong>DevOps :</strong> CI/CD <strong>GitHub Actions</strong> (55 tests dont 12 E2E Playwright), déploiement automatique sur VPS Linux (Caddy, systemd), supervision et sauvegardes.</li>
+                            <li data-i18n="exp_gaz_b5"><strong>Produit :</strong> préparation de <strong>GazTech Pro</strong>, version multi-sociétés de l'application pour d'autres distributeurs.</li>
+                        </ul>
+                    </div>
+                </div>
+
                 <!-- PROXIEL -->
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
