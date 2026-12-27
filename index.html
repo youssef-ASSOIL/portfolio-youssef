@@ -534,6 +534,10 @@
                     <i class="fa-solid fa-cubes-stacked"></i>
                     <span data-i18n="arch_proj_assala">Assala Iskane ERP · Spring Boot 3 &amp; Docker</span>
                 </button>
+                <button type="button" class="arch-proj-tab" data-arch-proj="gaztech">
+                    <i class="fa-solid fa-fire-flame-curved"></i>
+                    <span data-i18n="arch_proj_gaztech">GazTech Pro · Node.js &amp; PostgreSQL</span>
+                </button>
             </div>
 
             <!-- Interactive Layer Selector -->
@@ -773,6 +777,91 @@
                         <text class="arch-sub" x="861" y="534" text-anchor="middle">Livraison site</text>
                         <text class="arch-tag" x="861" y="556" text-anchor="middle">/getBesoinsRM</text>
                     </svg>
+
+                    <!-- Blueprint 3: GazTech Pro (React PWA / Node.js / PostgreSQL / multi-marque) -->
+                    <svg id="archSvgGaztech" viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schéma d'architecture GazTech Pro : PWA hors ligne, API Node.js n-tiers, PostgreSQL, CI/CD et multi-marque." style="display: none;" xmlns:c2pa="http://c2pa.org/manifest">
+                        <defs>
+                            <marker id="archArrowGaz" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                                <path d="M0,0 L10,5 L0,10 z" fill="#45c4d3"/>
+                            </marker>
+                            <marker id="archArrowGazAlt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                                <path d="M0,0 L10,5 L0,10 z" fill="#A78BFA"/>
+                            </marker>
+                        </defs>
+
+                        <line x1="480" y1="66" x2="480" y2="92" class="arch-edge arch-edge-main" marker-end="url(#archArrowGaz)"/>
+                        <line x1="480" y1="164" x2="480" y2="186" class="arch-edge arch-edge-main" marker-end="url(#archArrowGaz)"/>
+                        <line x1="540" y1="315" x2="586" y2="315" class="arch-edge arch-edge-alt" marker-end="url(#archArrowGazAlt)"/>
+
+                        <!-- Clients -->
+                        <rect class="arch-box arch-box-ext" x="270" y="16" width="420" height="50" rx="8"/>
+                        <text class="arch-tag" x="480" y="34" text-anchor="middle">UTILISATEURS · GÉRANT · COMPTABLE · LIVREURS</text>
+                        <text class="arch-sub" x="480" y="52" text-anchor="middle">Navigateur &amp; mobile · HTTPS · Interface FR / AR</text>
+
+                        <!-- 01 PWA -->
+                        <rect class="arch-box arch-box-main" x="160" y="94" width="640" height="70" rx="8"/>
+                        <text class="arch-tag" x="480" y="112" text-anchor="middle">01 — PWA REACT 18 + VITE · UTILISABLE HORS LIGNE</text>
+                        <rect class="arch-chip" x="180" y="122" width="285" height="32" rx="6"/>
+                        <text class="arch-chip-lbl" x="322" y="143" text-anchor="middle">SERVICE WORKER + FILE IDEMPOTENTE</text>
+                        <rect class="arch-chip" x="495" y="122" width="285" height="32" rx="6"/>
+                        <text class="arch-chip-lbl" x="637" y="143" text-anchor="middle">5 RÔLES · FR / AR · NOTIFICATIONS PUSH</text>
+
+                        <!-- VPS group -->
+                        <rect class="arch-group" x="40" y="188" width="880" height="236" rx="10"/>
+                        <text class="arch-tag" x="480" y="208" text-anchor="middle">VPS LINUX · CADDY (HTTPS AUTO) · SYSTEMD — UNE INSTANCE PAR SOCIÉTÉ</text>
+
+                        <!-- 02 API -->
+                        <rect class="arch-box arch-box-main" x="60" y="222" width="480" height="186" rx="8"/>
+                        <text class="arch-tag" x="300" y="242" text-anchor="middle">02 — API NODE.JS / EXPRESS · N-TIERS + INJECTION DE DÉPENDANCES</text>
+                        <rect class="arch-chip" x="80" y="258" width="210" height="64" rx="7"/>
+                        <text class="arch-chip-lbl" x="185" y="284" text-anchor="middle">ROUTES → SERVICES → DÉPÔTS</text>
+                        <text class="arch-chip-sub" x="185" y="302" text-anchor="middle">Couches découplées et testables</text>
+                        <rect class="arch-chip arch-chip-alt" x="310" y="258" width="210" height="64" rx="7"/>
+                        <text class="arch-chip-lbl" x="415" y="284" text-anchor="middle">CONCURRENCE OPTIMISTE</text>
+                        <text class="arch-chip-sub" x="415" y="302" text-anchor="middle">409 si la version a changé</text>
+                        <rect class="arch-chip" x="80" y="332" width="210" height="62" rx="7"/>
+                        <text class="arch-chip-lbl" x="185" y="357" text-anchor="middle">AUTHENTIFICATION &amp; RÔLES</text>
+                        <text class="arch-chip-sub" x="185" y="375" text-anchor="middle">scrypt · jetons signés HMAC</text>
+                        <rect class="arch-chip" x="310" y="332" width="210" height="62" rx="7"/>
+                        <text class="arch-chip-lbl" x="415" y="357" text-anchor="middle">OCR BONS DE LIVRAISON</text>
+                        <text class="arch-chip-sub" x="415" y="375" text-anchor="middle">3 passes · vote · contrôle totaux</text>
+
+                        <!-- 03 Data -->
+                        <rect class="arch-box arch-box-alt" x="590" y="222" width="310" height="186" rx="8"/>
+                        <text class="arch-tag arch-tag-alt" x="745" y="242" text-anchor="middle">03 — PERSISTANCE · POSTGRESQL</text>
+                        <rect class="arch-chip arch-chip-alt" x="610" y="258" width="270" height="42" rx="6"/>
+                        <text class="arch-chip-lbl" x="745" y="284" text-anchor="middle">Base dédiée à chaque société</text>
+                        <rect class="arch-chip arch-chip-alt" x="610" y="310" width="270" height="42" rx="6"/>
+                        <text class="arch-chip-lbl" x="745" y="336" text-anchor="middle">Journal d'audit + restauration</text>
+                        <rect class="arch-chip arch-chip-alt" x="610" y="362" width="270" height="34" rx="6"/>
+                        <text class="arch-chip-lbl" x="745" y="384" text-anchor="middle">Sauvegardes quotidiennes</text>
+
+                        <!-- 04 CI/CD + multi-marque -->
+                        <line x1="30" y1="440" x2="930" y2="440" class="arch-divider"/>
+                        <text class="arch-tag" x="480" y="460" text-anchor="middle">04 — CI/CD GITHUB ACTIONS &amp; DÉPLOIEMENT MULTI-MARQUE</text>
+
+                        <rect class="arch-box arch-box-ext" x="50" y="474" width="196" height="42" rx="8"/>
+                        <text class="arch-lbl arch-lbl-sm" x="148" y="500" text-anchor="middle">1. PUSH GITHUB</text>
+                        <line x1="246" y1="495" x2="268" y2="495" class="arch-edge arch-edge-main" marker-end="url(#archArrowGaz)"/>
+                        <rect class="arch-box arch-box-ext" x="270" y="474" width="196" height="42" rx="8"/>
+                        <text class="arch-lbl arch-lbl-sm" x="368" y="500" text-anchor="middle">2. TESTS UNITAIRES</text>
+                        <line x1="466" y1="495" x2="488" y2="495" class="arch-edge arch-edge-main" marker-end="url(#archArrowGaz)"/>
+                        <rect class="arch-box arch-box-ext" x="490" y="474" width="196" height="42" rx="8"/>
+                        <text class="arch-lbl arch-lbl-sm" x="588" y="500" text-anchor="middle">3. TESTS E2E PLAYWRIGHT</text>
+                        <line x1="686" y1="495" x2="708" y2="495" class="arch-edge arch-edge-main" marker-end="url(#archArrowGaz)"/>
+                        <rect class="arch-box arch-box-main" x="710" y="474" width="200" height="42" rx="8"/>
+                        <text class="arch-lbl arch-lbl-sm" x="810" y="500" text-anchor="middle">4. DÉPLOIEMENT VPS</text>
+
+                        <rect class="arch-chip arch-chip-alt" x="50" y="530" width="270" height="50" rx="7"/>
+                        <text class="arch-chip-lbl" x="185" y="551" text-anchor="middle">marques/&lt;société&gt;/marque.json</text>
+                        <text class="arch-chip-sub" x="185" y="568" text-anchor="middle">Un seul code pour toutes les sociétés</text>
+                        <rect class="arch-chip arch-chip-alt" x="345" y="530" width="270" height="50" rx="7"/>
+                        <text class="arch-chip-lbl" x="480" y="551" text-anchor="middle">LOGO · VILLES · CAMIONS · FACTURES</text>
+                        <text class="arch-chip-sub" x="480" y="568" text-anchor="middle">Personnalisés par client</text>
+                        <rect class="arch-chip arch-chip-alt" x="640" y="530" width="270" height="50" rx="7"/>
+                        <text class="arch-chip-lbl" x="775" y="551" text-anchor="middle">1 SERVEUR + 1 BASE PAR CLIENT</text>
+                        <text class="arch-chip-sub" x="775" y="568" text-anchor="middle">Données isolées, jamais partagées</text>
+                    <metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4MTc5NWU1Yi1mZTU5LTQ4ZGMtYjU5Yy1jMDJiM2NiODU5MDgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaC90e+pUbQWKhQxHfJmBDqwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiOWU0NGQ5Yi0wYzMzLTRiNTEtOTE1Mi05ZjIzNGIyYTQ3OTRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNouYJdzYKbdypKthaBXvrf3QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggXR/IfIGp5RdBMU2LpjeH2acxcIHctlRZzHd/F2h8BDmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAGOaWHd0CyanxHgPO3oxlwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIM/v2hjHWdh7R7xWRSXzApo60lA9/gR04vN0wqzzUHnMZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSDTZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjgxNzk1ZTViLWZlNTktNDhkYy1iNTljLWMwMmIzY2I4NTkwOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmIyODBjZTI3LWFiOGYtNDE1OC04Y2Y0LTQ3ZTkzNGEwZTExNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBdH8h8ganlF0ExTYumN4fZpzFwgdy2VFnMd38XaHwEOaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggBTMV/8aHaJzoU6jN9R0P2zAp58rVsnBAt853Vkzk8FuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggvnPKtdr7vG6WdS8FP5tCzvHtoGQWN7c7OYbRfetYNnR0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHcQvGVzbuD/GWPaPbyOnlJfJxxobBPK3nkLyevP5u9dD/AbnNeXY2cpnqSr2MDRl6hhKw2aQvnFuyc3qZ+L7QU=</c2pa:manifest></metadata></svg>
                 </div>
             </div>
         </div>

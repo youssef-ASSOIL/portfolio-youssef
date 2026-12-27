@@ -216,6 +216,7 @@ const I18N = {
 
         arch_proj_sepa: 'SEPA Pro · .NET 9 & ISO 20022',
         arch_proj_assala: 'Assala Iskane ERP · Spring Boot 3 & Docker',
+        arch_proj_gaztech: 'GazTech Pro · Node.js &amp; PostgreSQL',
         modal_tab_overview: 'Aperçu',
         modal_tab_arch: 'Architecture & Docker',
         modal_tab_workflow: 'Circuit 6 Niveaux',
@@ -427,6 +428,7 @@ const I18N = {
 
         arch_proj_sepa: 'SEPA Pro · .NET 9 & ISO 20022',
         arch_proj_assala: 'Assala Iskane ERP · Spring Boot 3 & Docker',
+        arch_proj_gaztech: 'GazTech Pro · Node.js &amp; PostgreSQL',
         modal_tab_overview: 'Overview',
         modal_tab_arch: 'Architecture & Docker',
         modal_tab_workflow: '6-Stage Approval',
@@ -638,6 +640,7 @@ const I18N = {
 
         arch_proj_sepa: 'SEPA Pro · .NET 9 & ISO 20022',
         arch_proj_assala: 'Assala Iskane ERP · Spring Boot 3 & Docker',
+        arch_proj_gaztech: 'GazTech Pro · Node.js &amp; PostgreSQL',
         modal_tab_overview: 'Übersicht',
         modal_tab_arch: 'Architektur & Docker',
         modal_tab_workflow: '6-Stufiger Workflow',
@@ -849,6 +852,7 @@ const I18N = {
 
         arch_proj_sepa: 'SEPA Pro · .NET 9 ومعيار ISO 20022',
         arch_proj_assala: 'Assala Iskane ERP · Spring Boot و Docker',
+        arch_proj_gaztech: 'GazTech Pro · Node.js و PostgreSQL',
         modal_tab_overview: 'نظرة عامة',
         modal_tab_arch: 'الهندسة المعمارية و Docker',
         modal_tab_workflow: 'مسار المصادقة (6 مستويات)',
@@ -945,6 +949,113 @@ const ARCH_PROJECTS = {
                 ar: {
                     title: '04 — External Integrations & CI/CD (تكامل XML/XSD والأتمتة)',
                     desc: 'توليد ملفات XML البنكية (SCT/SDD) والتحقق التلقائي منها عبر مخططات XSD الرسمية قبل التصدير، مع خطوط تكامل مستمر GitHub Actions لأتمتة الاختبارات.'
+                }
+            }
+        }
+    },
+    gaztech: {
+        "terminalTitle": "architecture-blueprint@node-gaztech-pro: ~",
+        "intro": {
+            "fr": "Architecture de <strong>GazTech Pro</strong>, issue de GazToday (en production) : PWA <strong>React 18</strong> hors ligne, API <strong>Node.js / Express</strong> n-tiers, <strong>PostgreSQL</strong>, CI/CD GitHub Actions et une installation isolée par société.",
+            "en": "Architecture of <strong>GazTech Pro</strong>, built from GazToday (in production): offline <strong>React 18</strong> PWA, n-tier <strong>Node.js / Express</strong> API, <strong>PostgreSQL</strong>, GitHub Actions CI/CD and one isolated installation per company.",
+            "de": "Architektur von <strong>GazTech Pro</strong>, entstanden aus GazToday (im Einsatz): Offline-PWA mit <strong>React 18</strong>, N-Tier-API mit <strong>Node.js / Express</strong>, <strong>PostgreSQL</strong>, CI/CD mit GitHub Actions und eine isolierte Installation pro Firma.",
+            "ar": "هندسة <strong>GazTech Pro</strong> المبنية على GazToday (قيد الاستخدام): تطبيق PWA بـ <strong>React 18</strong> يعمل بدون إنترنت، واجهة API بـ <strong>Node.js / Express</strong> متعددة الطبقات، <strong>PostgreSQL</strong>، CI/CD عبر GitHub Actions، وتثبيت معزول لكل شركة."
+        },
+        "layers": {
+            "layer1": {
+                "tab": {
+                    "fr": "PWA hors ligne",
+                    "en": "Offline PWA",
+                    "de": "Offline-PWA",
+                    "ar": "PWA بدون إنترنت"
+                },
+                "fr": {
+                    "title": "01 — PWA React 18 (interface & mode hors ligne)",
+                    "desc": "Application React 18 + Vite installable sur téléphone. Un service worker et une file d'envoi idempotente (identifiant unique par feuille) permettent aux livreurs de travailler sans réseau : une feuille envoyée deux fois n'est enregistrée qu'une seule fois. Interface en français et en arabe, 5 rôles et notifications push."
+                },
+                "en": {
+                    "title": "01 — React 18 PWA (UI & offline mode)",
+                    "desc": "React 18 + Vite app installable on phones. A service worker and an idempotent send queue (unique id per sheet) let drivers work without a network: a sheet sent twice is saved only once. French and Arabic interface, 5 roles and push notifications."
+                },
+                "de": {
+                    "title": "01 — React-18-PWA (Oberfläche & Offline-Modus)",
+                    "desc": "React-18-+-Vite-App, auf dem Handy installierbar. Ein Service Worker und eine idempotente Sendewarteschlange (eindeutige ID pro Blatt) lassen Fahrer ohne Netz arbeiten: Ein doppelt gesendetes Blatt wird nur einmal gespeichert. Oberfläche auf Französisch und Arabisch, 5 Rollen und Push-Benachrichtigungen."
+                },
+                "ar": {
+                    "title": "01 — تطبيق PWA بـ React 18 (الواجهة والعمل بدون إنترنت)",
+                    "desc": "تطبيق React 18 + Vite قابل للتثبيت على الهاتف. يتيح service worker وطابور إرسال idempotent (معرّف فريد لكل ورقة) للموزعين العمل بدون شبكة: الورقة المرسلة مرتين تُسجَّل مرة واحدة فقط. واجهة بالفرنسية والعربية، 5 أدوار وإشعارات فورية."
+                }
+            },
+            "layer2": {
+                "tab": {
+                    "fr": "API Node.js n-tiers",
+                    "en": "n-tier Node.js API",
+                    "de": "N-Tier-Node.js-API",
+                    "ar": "API Node.js متعددة الطبقات"
+                },
+                "fr": {
+                    "title": "02 — API Node.js / Express (logique métier)",
+                    "desc": "Architecture n-tiers avec injection de dépendances : routes, services métier et dépôts sont découplés et testés séparément. Contrôle de version optimiste (réponse 409 si un autre appareil a modifié la donnée), mots de passe hachés avec scrypt, jetons signés HMAC, et lecture OCR des bons de livraison (3 passes, vote, vérification par les totaux)."
+                },
+                "en": {
+                    "title": "02 — Node.js / Express API (business logic)",
+                    "desc": "N-tier architecture with dependency injection: routes, domain services and repositories are decoupled and tested separately. Optimistic concurrency (409 if another device changed the record), scrypt-hashed passwords, HMAC-signed tokens, and OCR of delivery notes (3 passes, voting, check against totals)."
+                },
+                "de": {
+                    "title": "02 — Node.js-/Express-API (Geschäftslogik)",
+                    "desc": "N-Tier-Architektur mit Dependency Injection: Routen, Fachservices und Repositories sind entkoppelt und einzeln getestet. Optimistische Versionskontrolle (409, wenn ein anderes Gerät den Datensatz geändert hat), mit scrypt gehashte Passwörter, HMAC-signierte Tokens und OCR von Lieferscheinen (3 Durchläufe, Abstimmung, Prüfung gegen Summen)."
+                },
+                "ar": {
+                    "title": "02 — واجهة API بـ Node.js / Express (منطق العمل)",
+                    "desc": "بنية متعددة الطبقات مع حقن التبعيات: المسارات وخدمات العمل والمستودعات منفصلة ومختبرة كل واحدة على حدة. تحكم تفاؤلي في النسخ (رد 409 إذا عدّل جهاز آخر المعلومة)، كلمات مرور مشفرة بـ scrypt، رموز موقعة بـ HMAC، وقراءة OCR لوصولات التسليم (3 مرات، تصويت، مراجعة بالمجاميع)."
+                }
+            },
+            "layer3": {
+                "tab": {
+                    "fr": "Données PostgreSQL",
+                    "en": "PostgreSQL data",
+                    "de": "PostgreSQL-Daten",
+                    "ar": "بيانات PostgreSQL"
+                },
+                "fr": {
+                    "title": "03 — Persistance PostgreSQL (intégrité & traçabilité)",
+                    "desc": "Chaque société a sa propre base PostgreSQL : aucune donnée n'est partagée entre clients. Chaque modification passe par un journal d'audit qui permet de retrouver qui a fait quoi et de restaurer une donnée. Des sauvegardes automatiques sont faites chaque jour."
+                },
+                "en": {
+                    "title": "03 — PostgreSQL persistence (integrity & traceability)",
+                    "desc": "Each company has its own PostgreSQL database: no data is shared between customers. Every change goes through an audit log that shows who did what and allows a record to be restored. Automatic backups run every day."
+                },
+                "de": {
+                    "title": "03 — PostgreSQL-Persistenz (Integrität & Nachvollziehbarkeit)",
+                    "desc": "Jede Firma hat ihre eigene PostgreSQL-Datenbank: Zwischen Kunden werden keine Daten geteilt. Jede Änderung läuft über ein Audit-Log, das zeigt, wer was getan hat, und eine Wiederherstellung erlaubt. Automatische Backups laufen täglich."
+                },
+                "ar": {
+                    "title": "03 — حفظ البيانات بـ PostgreSQL (السلامة والتتبع)",
+                    "desc": "لكل شركة قاعدة PostgreSQL خاصة بها: لا تُشارك أي معلومة بين الزبناء. كل تعديل يمر عبر سجل تدقيق يبيّن من فعل ماذا ويسمح باسترجاع المعلومة. نسخ احتياطية تلقائية كل يوم."
+                }
+            },
+            "layer4": {
+                "tab": {
+                    "fr": "CI/CD & multi-marque",
+                    "en": "CI/CD & multi-brand",
+                    "de": "CI/CD & Multi-Marke",
+                    "ar": "CI/CD وتعدد الهويات"
+                },
+                "fr": {
+                    "title": "04 — CI/CD & déploiement multi-marque",
+                    "desc": "À chaque push, GitHub Actions lance les tests unitaires et les tests de bout en bout Playwright, puis déploie sur un VPS Linux (Caddy pour le HTTPS, systemd, supervision et alertes). Un seul code sert toutes les sociétés : chacune a son fichier marques/<société>/marque.json (logo, villes, camions, factures) et sa propre installation."
+                },
+                "en": {
+                    "title": "04 — CI/CD & multi-brand deployment",
+                    "desc": "On every push, GitHub Actions runs unit tests and Playwright end-to-end tests, then deploys to a Linux VPS (Caddy for HTTPS, systemd, monitoring and alerts). One codebase serves every company: each has its own marques/<company>/marque.json file (logo, towns, trucks, invoices) and its own installation."
+                },
+                "de": {
+                    "title": "04 — CI/CD & Multi-Marken-Deployment",
+                    "desc": "Bei jedem Push führt GitHub Actions Unit-Tests und Playwright-End-to-End-Tests aus und deployt dann auf einen Linux-VPS (Caddy für HTTPS, systemd, Monitoring und Alarme). Eine Codebasis dient allen Firmen: Jede hat ihre Datei marques/<firma>/marque.json (Logo, Orte, LKW, Rechnungen) und eine eigene Installation."
+                },
+                "ar": {
+                    "title": "04 — CI/CD والنشر متعدد الهويات",
+                    "desc": "مع كل push، يشغّل GitHub Actions الاختبارات الوحدوية واختبارات Playwright الشاملة، ثم ينشر على VPS Linux (Caddy لـ HTTPS، systemd، مراقبة وتنبيهات). كود واحد يخدم كل الشركات: لكل شركة ملف marques/<الشركة>/marque.json (الشعار، المدن، الشاحنات، الفواتير) وتثبيت خاص بها."
                 }
             }
         }
@@ -1071,17 +1182,13 @@ function updateArchView() {
     });
 
     // Toggle Visible SVG
-    const svgSepa = document.getElementById('archSvgSepa');
-    const svgAssala = document.getElementById('archSvgAssala');
-    if (svgSepa && svgAssala) {
-        if (currentArchProject === 'sepa') {
-            svgSepa.style.display = 'block';
-            svgAssala.style.display = 'none';
-        } else {
-            svgSepa.style.display = 'none';
-            svgAssala.style.display = 'block';
+    const archSvgs = { sepa: 'archSvgSepa', assala: 'archSvgAssala', gaztech: 'archSvgGaztech' };
+    Object.keys(archSvgs).forEach(key => {
+        const svg = document.getElementById(archSvgs[key]);
+        if (svg) {
+            svg.style.display = (key === currentArchProject) ? 'block' : 'none';
         }
-    }
+    });
 
     updateArchExplainer();
 }
@@ -2322,7 +2429,7 @@ if (form) {
 // 7. Scroll Reveal Animations
 // ==========================================================================
 const revealTargets = document.querySelectorAll(
-    '.skill-card, .portfolio-card, .timeline-item, .section-title, .eyebrow, .contact-info, .contact-form, .architecture-intro, .arch-window, .edu-card'
+    '.skill-card, .portfolio-card, .timeline-item, .section-title, .eyebrow, .contact-info, .contact-form, .architecture-intro, .arch-window, .edu-card, .gz-case, .gz-feature, .gz-saas'
 );
 revealTargets.forEach(el => el.classList.add('reveal'));
 
