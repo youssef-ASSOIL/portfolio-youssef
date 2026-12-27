@@ -29,7 +29,9 @@ const I18N = {
         gz_n_roles: 'rôles utilisateurs',
         gz_n_lang: 'interface bilingue',
         gz_cta: 'Voir gaztoday.com',
+        gz_cta_demo: 'Demander une démo en direct',
         gz_mock_title: 'Clôture du jour · données de démonstration',
+        gz_video_bar: 'GazTech Pro · démonstration (données inventées)',
         gz_mock_paid: 'Encaissé',
         gz_mock_bottles: 'Bouteilles',
         gz_mock_gap: 'Écart',
@@ -241,7 +243,9 @@ const I18N = {
         gz_n_roles: 'user roles',
         gz_n_lang: 'bilingual interface',
         gz_cta: 'Visit gaztoday.com',
+        gz_cta_demo: 'Book a live demo',
         gz_mock_title: 'Daily closing · demo data',
+        gz_video_bar: 'GazTech Pro · demo (made-up data)',
         gz_mock_paid: 'Collected',
         gz_mock_bottles: 'Cylinders',
         gz_mock_gap: 'Gap',
@@ -453,7 +457,9 @@ const I18N = {
         gz_n_roles: 'Benutzerrollen',
         gz_n_lang: 'zweisprachige Oberfläche',
         gz_cta: 'gaztoday.com ansehen',
+        gz_cta_demo: 'Live-Demo anfragen',
         gz_mock_title: 'Tagesabschluss · Demodaten',
+        gz_video_bar: 'GazTech Pro · Demo (erfundene Daten)',
         gz_mock_paid: 'Kassiert',
         gz_mock_bottles: 'Flaschen',
         gz_mock_gap: 'Differenz',
@@ -665,7 +671,9 @@ const I18N = {
         gz_n_roles: 'أدوار للمستخدمين',
         gz_n_lang: 'واجهة بلغتين',
         gz_cta: 'زيارة gaztoday.com',
+        gz_cta_demo: 'اطلب عرضًا مباشرًا',
         gz_mock_title: 'إغلاق اليوم · بيانات تجريبية',
+        gz_video_bar: 'GazTech Pro · عرض تجريبي (بيانات مخترعة)',
         gz_mock_paid: 'المحصّل',
         gz_mock_bottles: 'القنينات',
         gz_mock_gap: 'الفرق',
@@ -2530,7 +2538,8 @@ if (terminalOutput) {
                     '  3. Astreinte Mobile  — .NET MAUI, C#, SQLite (Offline-First)\n' +
                     '  4. Assala Iskane ERP — Spring Boot 3 (Java 17), React 18, MySQL, Docker\n' +
                     '  5. H&C Cleaning      — Angular 20, TypeScript, Tailwind CSS\n' +
-                    '  6. GazToday          — React 18, Node.js / Express, Vite, VPS Linux';
+                    '  6. GazToday          — React 18, Node.js / Express, PostgreSQL, CI/CD (in production)\n' +
+                    '  7. GazTech Pro       — multi-brand SaaS, offline PWA, Node.js, PostgreSQL';
             } else if (currentLang === 'de') {
                 out.innerHTML = '<span class="ok">Realisierte Projekte:</span>\n' +
                     '  1. SEPA Pro          — C# / .NET 9, Blazor, EF Core, SQL Server, XML ISO 20022\n' +
@@ -2538,7 +2547,8 @@ if (terminalOutput) {
                     '  3. Astreinte Mobile  — .NET MAUI, C#, SQLite (Offline-Betrieb)\n' +
                     '  4. Assala Iskane ERP — Spring Boot 3 (Java 17), React 18, MySQL, Docker\n' +
                     '  5. H&C Cleaning      — Angular 20, TypeScript, Tailwind CSS\n' +
-                    '  6. GazToday          — React 18, Node.js / Express, Vite, VPS Linux';
+                    '  6. GazToday          — React 18, Node.js / Express, PostgreSQL, CI/CD (im Einsatz)\n' +
+                    '  7. GazTech Pro       — Multi-Marken-SaaS, Offline-PWA, Node.js, PostgreSQL';
             } else if (currentLang === 'ar') {
                 out.innerHTML = '<span class="ok">المشاريع المنجزة:</span>\n' +
                     '  1. SEPA Pro          — C# / .NET 9, Blazor, EF Core, SQL Server, XML ISO 20022\n' +
@@ -2546,7 +2556,8 @@ if (terminalOutput) {
                     '  3. Astreinte Mobile  — .NET MAUI, C#, SQLite (Offline-First)\n' +
                     '  4. Assala Iskane ERP — Spring Boot 3 (Java 17), React 18, MySQL, Docker\n' +
                     '  5. H&C Cleaning      — Angular 20, TypeScript, Tailwind CSS\n' +
-                    '  6. GazToday          — React 18, Node.js / Express, Vite, VPS Linux';
+                    '  6. GazToday          — React 18, Node.js / Express, PostgreSQL, CI/CD (قيد الاستخدام)\n' +
+                    '  7. GazTech Pro       — SaaS متعدد الهويات، PWA بدون إنترنت, Node.js, PostgreSQL';
             } else {
                 out.innerHTML = '<span class="ok">Projets réalisés :</span>\n' +
                     '  1. SEPA Pro          — C# / .NET 9, Blazor, EF Core, SQL Server, XML ISO 20022\n' +
@@ -2554,10 +2565,11 @@ if (terminalOutput) {
                     '  3. Astreinte Mobile  — .NET MAUI, C#, SQLite (Mode Hors-Ligne)\n' +
                     '  4. Assala Iskane ERP — Spring Boot 3 (Java 17), React 18, MySQL, Docker\n' +
                     '  5. H&C Cleaning      — Angular 20, TypeScript, Tailwind CSS\n' +
-                    '  6. GazToday          — React 18, Node.js / Express, Vite, VPS Linux';
+                    '  6. GazToday          — React 18, Node.js / Express, PostgreSQL, CI/CD (en production)\n' +
+                    '  7. GazTech Pro       — SaaS multi-marque, PWA hors ligne, Node.js, PostgreSQL';
             }
         } else if (cmd === 'skills') {
-            out.textContent = 'C#/.NET      : .NET 9, Blazor, .NET MAUI, Entity Framework Core\nBackend      : Java 17, Spring Boot 3, PHP (Symfony, CodeIgniter 4)\nFrontend     : React 18, TypeScript, Angular\nData & DevOps: SQL Server, MySQL, SQLite, Docker, GitHub Actions, Linux';
+            out.textContent = 'C#/.NET      : .NET 9, Blazor, .NET MAUI, Entity Framework Core\nBackend      : Java 17, Spring Boot 3, PHP (Symfony, CodeIgniter 4)\nFrontend     : React 18, TypeScript, Angular\nNode.js      : Express, PWA (React 18 + Vite), API REST\nData & DevOps: PostgreSQL, SQL Server, MySQL, SQLite, Docker, GitHub Actions, Linux, Caddy';
         } else if (cmd === 'contact') {
             out.innerHTML = 'Email        : <span class="ok">assoilyoussef02@gmail.com</span>\nTéléphone    : +33 7 66 31 93 53\nLinkedIn     : linkedin.com/in/assoilyoussef\nLocalisation : Montpellier, France (Mobile France & International)';
         } else if (cmd.startsWith('sudo hire')) {

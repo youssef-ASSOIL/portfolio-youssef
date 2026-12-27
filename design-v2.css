@@ -154,3 +154,11 @@ body { -webkit-font-smoothing: antialiased; }
     .gz-live-dot { animation: none; }
     .gz-mock { transform: none; }
 }
+
+/* Vidéo de démonstration GazTech Pro */
+.gz-video { margin: 0; border-radius: 18px; overflow: hidden; background: var(--bg-card); border: 1px solid var(--border-soft); box-shadow: 0 50px 100px -40px rgba(0, 0, 0, 0.75); }
+.gz-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0a0f1c; }
+.gz-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+.gz-btn { border: none; cursor: pointer; font-size: 0.95rem; }
+.gz-btn-ghost { background: transparent; color: var(--text-white); border: 1px solid var(--btn-border); box-shadow: none; }
+.gz-btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
